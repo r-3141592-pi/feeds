@@ -4,8 +4,8 @@
  <title>Transformer Circuits</title>
  <description>Unofficial RSS feed for Transformer Circuits Thread (transformer-circuits.pub)</description>
  <link>https://transformer-circuits.pub/</link>
- <lastBuildDate>Fri, 04 Dec 2026 00:51:57 -0000</lastBuildDate>
- <pubDate>Fri, 04 Dec 2026 00:51:57 -0000</pubDate>
+ <lastBuildDate>Sat, 05 Dec 2026 07:22:10 -0000</lastBuildDate>
+ <pubDate>Sat, 05 Dec 2026 07:22:10 -0000</pubDate>
  <item>
   <title>Interpretability team priorities update We describe our team&#x27;s current research directions, which are now geared toward present-day safety applications. We&#x27;re focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model cognition and generalization.</title>
   <description>October 2026</description>
@@ -416,7 +416,7 @@
                 we&#x27;re taking a page from David Haâs approach of simply creating websites (eg. World Models ) for research projects.</description>
   <link>https://distill.pub/2019/activation-atlas/</link>
   <guid>https://distill.pub/2019/activation-atlas/</guid>
-  <pubDate>Fri, 04 Dec 2026 00:51:57 -0000</pubDate>
+  <pubDate>Sat, 05 Dec 2026 07:22:10 -0000</pubDate>
  </item> <item>
   <title>Distill on Hiatus</title>
   <description>We think interpretability research benefits a lot from interactive articles (see Activation Atlases for a striking
@@ -425,7 +425,7 @@
                 we&#x27;re taking a page from David Haâs approach of simply creating websites (eg. World Models ) for research projects.</description>
   <link>https://distill.pub/2021/distill-hiatus/</link>
   <guid>https://distill.pub/2021/distill-hiatus/</guid>
-  <pubDate>Fri, 04 Dec 2026 00:51:57 -0000</pubDate>
+  <pubDate>Sat, 05 Dec 2026 07:22:10 -0000</pubDate>
  </item>
 </channel>
 </rss>
